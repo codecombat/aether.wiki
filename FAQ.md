@@ -1,0 +1,1 @@
+While a simple FAQ should be featured on README.md, this page will hold the rest of the questions.
